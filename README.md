@@ -74,14 +74,15 @@ The pipeline, roughly in the order it runs:
 | `writing-voice-mntrl` | Any text Matt signs for the MNTRL association: reads the MNTRL corpus `Notes/Writing voice MNTRL.md` and §1, §3, §4 of `Notes/Writing voice.md`, takes facts from the MNTRL project docs, and files every rewrite into the MNTRL note only |
 | `skeptical-person` | Reads a document as its most skeptical reader: five hardest questions with the line that invites each, which are already answered, the fact and owner for the rest, and the one assumption that sinks it. Shows gaps, rewrites nothing |
 
-### `venture-lab` (2 skills)
+### `venture-lab` (3 skills)
 
-Both write into the Obsidian vault and both default to "no business here".
+All three write into the Obsidian vault and all default to "no business here".
 
 | Skill | Purpose |
 |---|---|
 | `paper-digest` | Reads a paper or article Matt shares, explains the mechanism, judges it against a 7-gate rubric, files a `type: source` note with the PDF |
 | `idea-pressure-test` | Pressure-tests an idea Matt already has: 11 gates, three adversaries (investor, incumbent PM, target buyer), six verdicts, a pre-registered kill test, filed as a `type: idea` note with dated re-tests |
+| `my-idea-pressure-test` | Merged successor to `idea-pressure-test`: YC office-hours reality check and forcing questions asked one at a time (from Garry Tan's gstack), a sell-it-by-hand-first test (from Sahil Lavingia's `validate-idea`), a premise check, then the same 11 gates, three adversaries, six verdicts and a dated KILL/CONTINUE line, filed as a `type: idea` note |
 
 ### `tax-team` (8 skills)
 
